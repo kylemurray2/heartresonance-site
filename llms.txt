@@ -187,6 +187,7 @@ Yes. All session data is stored on your device only. Nothing is sent to any serv
 
 ## Blog posts
 
+- [Should you hum on the exhale?](https://heartresonance.app/blog/humming-and-breathing-sounds.html): What a breathing app's sound cue is for, how humming slows and steadies the exhale, the nasal nitric oxide research, and why the app offers no special "solfeggio" frequencies
 - [RR, ECG, or averaged BPM: choosing a heart rate sensor](https://heartresonance.app/blog/heart-rate-sensors-explained.html): The kinds of heart data a sensor can send, what each is good for, a side-by-side recording of a Polar H10 and a Garmin watch, and the recommended sensor
 - [Resonance is now on the App Store](https://heartresonance.app/blog/now-on-the-app-store.html): iPhone launch announcement — what's included and how to pair a sensor. App Store: https://apps.apple.com/us/app/resonance-hrv-biofeedback/id6812053481
 - [Vagus nerve stimulation without hardware](https://heartresonance.app/blog/vagus-nerve-stimulation-breathing.html): What the vagus nerve does, and how slow breathing at a personal resonance frequency engages it
