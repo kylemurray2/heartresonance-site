@@ -112,27 +112,30 @@
     automatically when powered on and worn.
   </p>
 
-  <h2 id="garmin-watches">Category 2: Garmin GPS watches — enable BLE broadcast in settings</h2>
+  <h2 id="garmin-watches">Category 2: Garmin GPS watches — turn on Broadcast Heart Rate</h2>
 
   <p>
-    Most Garmin GPS watches (Fenix, Forerunner, Vivoactive, Venu, Epix series) can broadcast their
-    wrist heart rate over BLE. This feature is off by default because it drains battery faster and
-    the watch's primary BLE link is usually to your phone.
+    Most Garmin GPS watches (fēnix, epix, Forerunner, Enduro, Instinct, Venu, vívoactive) can
+    broadcast their wrist heart rate over Bluetooth. It is off by default because it drains the
+    battery faster, and it is not the same as the watch's normal Bluetooth link to Garmin Connect.
+    The app needs the broadcast, not the Garmin Connect link.
   </p>
 
-  <p>To enable it:</p>
+  <p>To start broadcasting:</p>
 
   <ol>
-    <li>On the watch, go to <strong>Settings → Heart Rate → Broadcast Heart Rate</strong>.</li>
-    <li>Toggle it on. The watch will now advertise as a BLE HRM device.</li>
-    <li>Open Resonance: HRV Biofeedback and scan for devices. Your watch will appear.</li>
+    <li>On the watch, hold <strong>MENU</strong> (the UP button on most models).</li>
+    <li>Select <strong>Sensors &amp; Accessories → Wrist Heart Rate → Broadcast Heart Rate</strong>.
+      On some newer models the path starts at <strong>Health &amp; Wellness</strong> instead. Many
+      models also put <strong>Broadcast Heart Rate</strong> in the controls menu (hold LIGHT).</li>
+    <li>Leave the watch on the broadcast screen. Pressing STOP or BACK ends the broadcast.</li>
+    <li>Open Resonance: HRV Biofeedback and start a session. The app finds the watch by itself,
+      which can take up to 20 seconds.</li>
   </ol>
 
   <p>
-    On some Garmin models the setting is called <strong>Broadcast Heart Rate</strong> and appears
-    as a widget or a menu item within an activity rather than in the main settings. If you can't
-    find it, check the watch's manual or search "broadcast heart rate" in Garmin Connect IQ — there
-    are also free data fields that enable this.
+    Menu names vary between Garmin models. If yours doesn't match, search your watch's manual for
+    <strong>Broadcasting Heart Rate Data</strong>.
   </p>
 
   <div class="callout">
@@ -297,7 +300,7 @@
       </tr>
       <tr style="border-bottom: 1px solid var(--divider);">
         <td style="padding: 8px 12px;">Garmin GPS watch</td>
-        <td style="padding: 8px 12px;">Enable "Broadcast Heart Rate" in Settings</td>
+        <td style="padding: 8px 12px;">Turn on "Broadcast Heart Rate" (hold MENU → Sensors &amp; Accessories → Wrist Heart Rate)</td>
         <td style="padding: 8px 12px;">Good (BPM only)</td>
       </tr>
       <tr style="border-bottom: 1px solid var(--divider);">
@@ -338,6 +341,37 @@
   <p><strong>The device appears but won't connect.</strong> Your device may be connected to another
   app or phone. Disconnect it from the other device first. Some straps only allow one BLE connection
   at a time.</p>
+
+  <h3 id="garmin-troubleshooting">Garmin watch not connecting</h3>
+
+  <p><strong>Check the broadcast is still running.</strong> The watch has to show the broadcast
+  screen for the whole session. If it went back to the watch face, the broadcast stopped. Start it
+  again from the menu.</p>
+
+  <p><strong>Pick the watch by hand.</strong> In the app's settings, tap <strong>Heart rate
+  monitor</strong> and choose your watch from the list. Sessions then connect only to that watch
+  and ignore every other Bluetooth device nearby. If the watch shows up under "Other Bluetooth
+  devices", that is fine: choose it there.</p>
+
+  <p><strong>"Isn't sending heart rate" message.</strong> The app found your watch, but the watch
+  wasn't broadcasting heart rate, so the app kept searching. Turn on Broadcast Heart Rate and the
+  app connects within a few seconds.</p>
+
+  <p><strong>Don't pair it in your phone's Bluetooth settings.</strong> The app connects to the
+  broadcast directly. If you paired the watch's heart rate in Android or iOS Bluetooth settings,
+  remove that entry and let the app find it.</p>
+
+  <p><strong>Close other apps using the broadcast.</strong> Zwift, Strava, a bike computer, or a
+  gym machine connected to the same broadcast can block a second connection. Disconnect it first.</p>
+
+  <p><strong>Update the watch software.</strong> Garmin has acknowledged heart rate sensor and
+  broadcast problems in some fēnix 7 and fēnix 7 Pro software versions. Install the latest update
+  through Garmin Connect or Garmin Express.</p>
+
+  <p><strong>Still stuck?</strong> Email us at the address on our <a href="/support.html">support
+  page</a> with your watch model and phone model, and we'll look into it.</p>
+
+  <h3>Other problems</h3>
 
   <p><strong>It connects then drops.</strong> Keep your phone close (within 2 metres) during
   sessions. Thick walls, microwaves, and 2.4 GHz Wi-Fi can interfere with BLE. Move away from

@@ -51,7 +51,7 @@
   <h2>Frequently asked questions</h2>
 
   <h3>Which heart-rate monitors work with the app?</h3>
-  <p>Any Bluetooth LE heart-rate monitor that transmits the standard Heart Rate Service works — including Polar (H10, H9), Garmin (HRM-Pro, HRM-Dual), Wahoo, Coospo, and most chest straps. Chest straps are recommended over wrist optical sensors because HRV analysis needs beat-to-beat accuracy. See <a href="/how-it-works.html">How It Works</a> for details.</p>
+  <p>Any Bluetooth LE heart-rate monitor that transmits the standard Heart Rate Service works — including Polar (H10, H9), Garmin (HRM-Pro, HRM-Dual), Wahoo, Coospo, and most chest straps. GPS watches from Garmin, Polar, Suunto and others work too, once heart rate broadcast is turned on. Chest straps are recommended over wrist optical sensors because HRV analysis needs beat-to-beat accuracy. See <a href="/how-it-works.html">How It Works</a> for details.</p>
 
   <h3>The app can't find my heart-rate monitor</h3>
   <ul>
@@ -59,7 +59,19 @@
     <li>Moisten the electrodes and wear the strap snugly — most straps only advertise when they detect a heartbeat.</li>
     <li>Disconnect the strap from other apps or watches first; most straps allow only one Bluetooth connection at a time.</li>
     <li>Replace the strap battery if pairing is intermittent.</li>
+    <li>Choose the device by hand: in the app's settings, tap <em>Heart rate monitor</em> and pick it from the list. Sessions then connect only to that device.</li>
   </ul>
+
+  <h3>My Garmin watch won't connect</h3>
+  <p>A Garmin watch only shows up once it is broadcasting heart rate. Its normal link to Garmin Connect isn't enough.</p>
+  <ol>
+    <li>On the watch, hold <strong>MENU</strong> (UP on most models) and select <strong>Sensors &amp; Accessories → Wrist Heart Rate → Broadcast Heart Rate</strong>. On some newer models the path starts at <strong>Health &amp; Wellness</strong>. Many models also have <strong>Broadcast Heart Rate</strong> in the controls menu (hold LIGHT).</li>
+    <li>Leave the watch on the broadcast screen for the whole session. Pressing STOP or BACK ends the broadcast.</li>
+    <li>If the app still doesn't connect, open the app's settings, tap <em>Heart rate monitor</em>, and choose your watch from the list, even if it appears under "Other Bluetooth devices".</li>
+    <li>Don't pair the watch's heart rate in your phone's Bluetooth settings, and close other apps (Zwift, Strava) that may be using the broadcast.</li>
+    <li>Update the watch software. Garmin has acknowledged heart rate broadcast problems in some fēnix 7 and fēnix 7 Pro versions.</li>
+  </ol>
+  <p>Full steps for every device type: <a href="/blog/connecting-heart-rate-devices.html#garmin-troubleshooting">Connecting heart rate devices</a>. If none of this works, email us with your watch and phone model.</p>
 
   <h3>Can I use the app without a heart-rate monitor?</h3>
   <p>Yes. Guided breathing sessions work without any device — you just won't see live heart-rate coherence feedback or HRV scores.</p>
